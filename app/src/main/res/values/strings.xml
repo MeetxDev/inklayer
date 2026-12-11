@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkLayer</string>
+    <string name="service_label">InkLayer e-ink display</string>
+    <string name="tile_label">E-ink</string>
+    <string name="notify_label">InkLayer notification filter</string>
+    <string name="service_description">Captures what is on screen a few times per second and redraws it as an e-ink style grayscale image on top. Touches pass straight through to the app underneath. Nothing is stored or sent anywhere.</string>
+</resources>

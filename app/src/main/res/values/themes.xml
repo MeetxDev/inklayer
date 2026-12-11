@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="InkTheme" parent="@android:style/Theme.Material.Light">
+        <!-- Dark status/nav bar icons on the light background, so they survive the e-ink render -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- E-ink screens: plain white paper, black ink, no action bar, no animations -->
+    <style name="InkHome" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">#111111</item>
+        <item name="android:textColorPrimary">#111111</item>
+        <item name="android:textColorHint">#8A8A8A</item>
+    </style>
+</resources>

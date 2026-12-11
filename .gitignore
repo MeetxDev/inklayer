@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.apk
+*.keystore
+*.jks
+.idea/
+*.iml
+form-answers.md
